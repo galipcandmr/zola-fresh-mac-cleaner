@@ -1,0 +1,7 @@
+Zola Fresh includes cleanup code from KurguTemiz under the MIT license (see LICENSE).
+
+The official Apple Silicon package includes standalone FFmpeg and FFprobe executables built from FFmpeg 8.1.4, distributed under the GNU Lesser General Public License version 2.1 or later. See COPYING.LGPLv2.1. No FFmpeg code is linked into the Swift application. FFmpeg is provided without warranty.
+Source and build instructions for the bundled tools
+https://github.com/galipcandmr/zola-fresh-mac-cleaner/releases/tag/v1.1.0
+https://github.com/galipcandmr/zola-fresh-mac-cleaner/blob/v1.1.0/scripts/build-ffmpeg.sh
+https://ffmpeg.org/releases/ffmpeg-8.1.4.tar.xz

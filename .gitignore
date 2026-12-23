@@ -1,0 +1,9 @@
+.build/
+.qa/
+.swiftpm/
+.DS_Store
+*.app/
+*.zip
+*.dmg
+Resources/ffmpeg
+Resources/ffprobe
